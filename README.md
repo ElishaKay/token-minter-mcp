@@ -35,6 +35,10 @@ An MCP server providing tools for AI agents to mint ERC-20 tokens, supporting 21
 
 - **deployTokenGuide**: Guides token deployment with required parameters (chainId).
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-token-minter-mcp).
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) v18.x or higher
